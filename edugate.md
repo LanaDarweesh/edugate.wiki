@@ -6,5 +6,7 @@ to be able to login to edugate, you need to have a student email and valid passw
 ## steps
 1.click on EduGate 
 ![](https://github.com/LanaDarweesh/edugate/blob/main/screenshot1.png)
-2.
+2.click on asu account 
+![](https://github.com/LanaDarweesh/edugate/blob/main/screen%20shot.png)
+3.
 
