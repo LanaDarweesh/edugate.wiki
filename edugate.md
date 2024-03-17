@@ -1,6 +1,16 @@
-# what is Edugate?
- edugate is like a website for student they can see the courses they are taken and to submit the assignments 
-# how to open the courses?
+1.[what is ASU EduGate?](#what-is-ASU-EduGate)
+
+2.[how to view the courses?](#how-to-view-the-courses)
+# what is ASU EduGate?
+ ASU EduGate serves as an online learning platform for students at the Applied Science Private University (ASU).
+ in edugate you have:
+E-Registration: Students can register for courses and manage their academic schedules.
+Discounts and Grants: Information about available discounts and grants.
+Latest News: Updates related to ASU.
+Cadaveric Microanatomy Laboratory: Resources for students studying anatomy.
+Jordan Journal of Applied Science: Access to scientific publications.
+
+# how to view the courses?
 ## prerequisites 
 to be able to login to edugate, you need to have a student email and valid password 
 ## steps
@@ -27,7 +37,7 @@ to be able to login to edugate, you need to have a student email and valid passw
 5.a new page will display with your courses
 
 
-https://github.com/LanaDarweesh/edugate/blob/main/screen%20shot3.png
+![](https://github.com/LanaDarweesh/edugate/blob/main/screen%20shot3.png)
 
 
 6.you can see you assignments from timeline 
