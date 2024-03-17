@@ -5,4 +5,4 @@
 to be able to login to edugate, you need to have an email 
 ## steps
 1.input your email and password
-![image](C:\Users\lab1g03\Desktop\screenshot1.png)
+
