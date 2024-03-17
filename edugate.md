@@ -27,6 +27,9 @@ to be able to login to edugate, you need to have a student email and valid passw
 5.a new page will display with your courses
 
 
+https://github.com/LanaDarweesh/edugate/blob/main/screen%20shot3.png
+
+
 
 
 
