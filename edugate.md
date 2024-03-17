@@ -24,5 +24,10 @@ to be able to login to edugate, you need to have a student email and valid passw
 
 ![](https://github.com/LanaDarweesh/edugate/blob/main/screen%20shot2.png)
 
+5.a new page will display with your courses
+
+
+
+
 
 
