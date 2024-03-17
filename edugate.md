@@ -30,6 +30,14 @@ to be able to login to edugate, you need to have a student email and valid passw
 https://github.com/LanaDarweesh/edugate/blob/main/screen%20shot3.png
 
 
+6.you can see you assignments from timeline 
+
+
+![](https://github.com/LanaDarweesh/edugate/blob/main/screen%20shot4.png)
+
+
+
+
 
 
 
