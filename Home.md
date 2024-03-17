@@ -1,1 +1,1 @@
-Welcome to the edugate wiki!
+Welcome to the edugate w
